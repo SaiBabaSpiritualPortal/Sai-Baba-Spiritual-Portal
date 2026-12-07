@@ -1,36 +1,35 @@
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/chits.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/daily-quote.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/worship.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/miracles.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/privacy-policy.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/terms.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/about.html</loc>
-  </url>
-  <url>
-    <loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/disclaimer.html</loc>
-  </url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/aarti/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/about.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/articles/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/ask-sai-baba/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/chits.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/contact.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/daily-quote.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/disclaimer.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/festivals/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/mantras/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/miracles.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/naam-jaap/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/nine-thursday-vrat/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/nine-thursday-vrat/"/><xhtml:link rel="alternate" hreflang="te" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/te/nine-thursday-vrat/"/></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/privacy-policy.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/sai-baba-life-history/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/sai-satcharitra/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/shirdi/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/te/nine-thursday-vrat/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/nine-thursday-vrat/"/><xhtml:link rel="alternate" hreflang="te" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/te/nine-thursday-vrat/"/></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/te/thursday-pooja/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/thursday-pooja/"/><xhtml:link rel="alternate" hreflang="te" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/te/thursday-pooja/"/></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/compassion-and-humanity/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/eleven-promises/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/faith-and-patience/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/importance-of-udi/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/sabka-malik-ek/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/shraddha-and-saburi/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/teachings/spiritual-surrender/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/terms.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/thursday-pooja/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/thursday-pooja/"/><xhtml:link rel="alternate" hreflang="te" href="https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/te/thursday-pooja/"/></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/wallpapers/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://saibabaspiritualportal.github.io/Sai-Baba-Spiritual-Portal/worship.html</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>
